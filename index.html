@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style type="text/css">
+        #container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        form {
+            border-radius: 10px;
+            background-color: grey;
+            color: white;
+        }
+        .warna-merah {
+            background-color: red;
+        }
+        button {
+            width: 100%;    
+        }
+    </style>
+    <title>Halaman Login</title>
+</head>
+<body>
+    <div id="container">
+        <form class="border border-warning border-3 p-5 rounded" action="login.php" method="POST" >   
+            
+            <div style="text-align: center;">
+                 <img src="https://images.seeklogo.com/logo-png/1/2/batman-logo-png_seeklogo-17070.png" style="width: 150px;" />
+            </div>            
+
+            <p style="text-align: center; font-size: 30px;">LOGIN</p>
+
+            <label class="form-label">Username:</label>
+            <input name="username" type="text" class="form-control"><!-- username -->
+
+            <label class="form-label">Password:</label>
+            <input name="password" type="password" class="form-control" style="margin-bottom: 10px"><!-- password -->
+
+            <button type="submit" class="btn btn-success warna-merah">Login</button>
+    </form>
+    </div>
+</body>
+</html>
